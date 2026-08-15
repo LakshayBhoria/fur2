@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian House — Furniture, Made Across Six Ateliers</title>
+<meta name="description" content="Meridian House designs and hand-finishes furniture across five ateliers — Kyoto, Milan, Copenhagen, Oaxaca, and Cape Town — shipped to sixty countries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&family=Public+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">Meridian House</a>
+    <nav class="nav__links">
+      <a href="#collections">Collections</a>
+      <a href="#ateliers">Ateliers</a>
+      <a href="#craft">Craft</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="nav__region" id="regionToggle" aria-haspopup="listbox">
+        <span id="regionLabel">Ships to India</span>
+        <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4"/></svg>
+      </button>
+      <a href="#contact" class="nav__cta">Book a Consultation</a>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="navMobile">
+    <a href="#collections">Collections</a>
+    <a href="#ateliers">Ateliers</a>
+    <a href="#craft">Craft</a>
+    <a href="#journal">Journal</a>
+    <a href="#contact" class="nav__cta">Book a Consultation</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__meridian" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="none">
+      <path id="meridianPath" d="M -100 780 C 250 620, 450 920, 800 700 C 1150 480, 1350 760, 1700 560" stroke="var(--brass)" stroke-width="1" fill="none" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Est. 1994 &mdash; Five Ateliers, One Meridian</p>
+      <h1 class="hero__headline">
+        Furniture that <em>remembers</em><br> where it was made.
+      </h1>
+      <p class="hero__sub">
+        Every piece leaves one of five ateliers — Kyoto, Milan, Copenhagen, Oaxaca, Cape Town —
+        carrying the hand of the maker who finished it. We call it the meridian: the line
+        that runs through everything we build.
+      </p>
+      <div class="hero__actions">
+        <a href="#collections" class="btn btn--dark">View the Collection</a>
+        <a href="#ateliers" class="btn btn--ghost">Trace an Atelier <span>→</span></a>
+      </div>
+      <div class="hero__stats">
+        <div><span>60+</span><small>countries shipped</small></div>
+        <div><span>5</span><small>working ateliers</small></div>
+        <div><span>11–19yr</span><small>frame guarantee</small></div>
+      </div>
+    </div>
+
+    <div class="hero__art" aria-hidden="true">
+      <svg viewBox="0 0 520 560" class="chair-svg">
+        <ellipse cx="260" cy="520" rx="190" ry="18" fill="var(--ink)" opacity="0.06"/>
+        <g stroke="var(--walnut)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M120 260 C120 140, 160 70, 260 70 C360 70, 400 140, 400 260"/>
+          <path d="M120 260 L120 420"/>
+          <path d="M400 260 L400 420"/>
+          <path d="M96 300 L120 300 M400 300 L424 300"/>
+          <path d="M96 300 L96 460 M424 300 L424 460"/>
+          <path d="M96 460 L150 460 M370 460 L424 460"/>
+          <path d="M150 460 L150 500 M370 460 L370 500"/>
+          <path d="M150 500 L150 520 M370 500 L370 520"/>
+          <path d="M120 420 Q260 460 400 420"/>
+          <path d="M150 300 Q260 340 370 300" opacity="0.55"/>
+          <path d="M150 340 Q260 380 370 340" opacity="0.4"/>
+        </g>
+        <circle cx="70" cy="120" r="3" fill="var(--brass)"/>
+        <circle cx="450" cy="180" r="3" fill="var(--brass)"/>
+        <path d="M70 120 Q 260 40 450 180" stroke="var(--brass)" stroke-width="1" fill="none" stroke-dasharray="3 5" opacity="0.6"/>
+      </svg>
+      <span class="hero__art-tag">No. 014 — Wren Lounge Chair, Kyoto Atelier</span>
+    </div>
+  </div>
+
+  <div class="hero__marquee">
+    <div class="hero__marquee-track">
+      <span>Kyoto — joinery</span><span>Milan — leathercraft</span><span>Copenhagen — steam-bent oak</span><span>Oaxaca — hand-loomed textile</span><span>Cape Town — stone &amp; brass</span>
+      <span>Kyoto — joinery</span><span>Milan — leathercraft</span><span>Copenhagen — steam-bent oak</span><span>Oaxaca — hand-loomed textile</span><span>Cape Town — stone &amp; brass</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHILOSOPHY STATEMENT ============ -->
+<section class="statement">
+  <p>
+    Global doesn't mean generic. <span>Each atelier keeps its own materials, its own tools,
+    its own hand</span> — we just make sure the proportions speak the same language,
+    piece to piece, continent to continent.
+  </p>
+</section>
+
+<!-- ============ COLLECTIONS ============ -->
+<section class="collections" id="collections">
+  <div class="section-head">
+    <p class="eyebrow">Collections</p>
+    <h2>Six pieces, five ateliers.</h2>
+    <a href="#" class="section-head__link">View full catalog →</a>
+  </div>
+
+  <div class="collection-grid">
+
+    <article class="piece piece--tall">
+      <div class="piece__art">
+        <svg viewBox="0 0 300 380"><g stroke="var(--linen)" stroke-width="2" fill="none">
+          <rect x="60" y="70" width="180" height="14" rx="4"/>
+          <path d="M75 84 L75 300 M225 84 L225 300"/>
+          <path d="M75 300 L60 340 M225 300 L240 340"/>
+          <path d="M100 150 L200 150 M100 190 L200 190 M100 230 L200 230"/>
+        </g></svg>
+      </div>
+      <div class="piece__meta">
+        <h3>Solano Sideboard</h3>
+        <p class="piece__origin">Copenhagen Atelier</p>
+        <dl class="spec">
+          <div><dt>Materials</dt><dd>Steam-bent oak, brass</dd></div>
+          <div><dt>Dimensions</dt><dd>180 × 46 × 78 cm</dd></div>
+          <div><dt>Lead time</dt><dd>9–11 weeks</dd></div>
+        </dl>
+        <p class="price">₹2,84,000</p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="piece__art">
+        <svg viewBox="0 0 300 300"><g stroke="var(--linen)" stroke-width="2" fill="none">
+          <ellipse cx="150" cy="150" rx="95" ry="60"/>
+          <path d="M55 150 L55 200 M245 150 L245 200"/>
+          <path d="M90 205 L80 240 M210 205 L220 240"/>
+        </g></svg>
+      </div>
+      <div class="piece__meta">
+        <h3>Arco Coffee Table</h3>
+        <p class="piece__origin">Milan Atelier</p>
+        <dl class="spec">
+          <div><dt>Materials</dt><dd>Travertine, walnut</dd></div>
+          <div><dt>Dimensions</dt><dd>Ø 95 × 34 cm</dd></div>
+        </dl>
+        <p class="price">₹1,42,500</p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="piece__art">
+        <svg viewBox="0 0 300 300"><g stroke="var(--linen)" stroke-width="2" fill="none">
+          <path d="M90 60 L90 230 M210 60 L210 230"/>
+          <path d="M75 230 L225 230"/>
+          <path d="M75 260 L225 260"/>
+          <path d="M90 230 L75 260 M210 230 L225 260"/>
+          <path d="M90 90 Q150 60 210 90"/>
+        </g></svg>
+      </div>
+      <div class="piece__meta">
+        <h3>Umbra Floor Lamp</h3>
+        <p class="piece__origin">Cape Town Atelier</p>
+        <dl class="spec">
+          <div><dt>Materials</dt><dd>Soapstone, blackened brass</dd></div>
+          <div><dt>Dimensions</dt><dd>34 × 34 × 152 cm</dd></div>
+        </dl>
+        <p class="price">₹98,000</p>
+      </div>
+    </article>
+
+    <article class="piece">
+      <div class="piece__art">
+        <svg viewBox="0 0 300 300"><g stroke="var(--linen)" stroke-width="2" fill="none">
+          <rect x="70" y="90" width="160" height="100" rx="10"/>
+          <path d="M85 190 L85 230 M215 190 L215 230"/>
+          <path d="M90 120 L210 120 M90 150 L210 150"/>
+        </g></svg>
+      </div>
+      <div class="piece__meta">
+        <h3>Palma Bench</h3>
+        <p class="piece__origin">Oaxaca Atelier</p>
+        <dl class="spec">
+          <div><dt>Materials</dt><dd>Parota wood, hand-loomed palm</dd></div>
+          <div><dt>Dimensions</dt><dd>140 × 38 × 44 cm</dd></div>
+        </dl>
+        <p class="price">₹76,500</p>
+      </div>
+    </article>
+
+    <article class="piece piece--tall">
+      <div class="piece__art">
+        <svg viewBox="0 0 300 380"><g stroke="var(--linen)" stroke-width="2" fill="none">
+          <path d="M100 90 C100 60, 200 60, 200 90 L200 260 L100 260 Z"/>
+          <path d="M100 260 L90 310 M200 260 L210 310"/>
+          <path d="M115 130 Q150 150 185 130" opacity="0.6"/>
+          <path d="M115 170 Q150 190 185 170" opacity="0.4"/>
+        </g></svg>
+      </div>
+      <div class="piece__meta">
+        <h3>Wren Lounge Chair</h3>
+        <p class="piece__origin">Kyoto Atelier</p>
+        <dl class="spec">
+          <div><dt>Materials</dt><dd>Ash frame, wool boucl&eacute;</dd></div>
+          <div><dt>Dimensions</dt><dd>78 × 84 × 72 cm</dd></div>
+          <div><dt>Lead time</dt><dd>7–9 weeks</dd></div>
+        </dl>
+        <p class="price">₹1,68,000</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ ATELIER MERIDIAN MAP (signature) ============ -->
+<section class="ateliers" id="ateliers">
+  <div class="section-head section-head--light">
+    <p class="eyebrow">The Meridian</p>
+    <h2>Five ateliers, one running line.</h2>
+    <p class="section-head__sub">Tap a point to see what's on the bench today.</p>
+  </div>
+
+  <div class="meridian-map">
+    <svg viewBox="0 0 1000 360" class="meridian-svg" id="meridianSvg">
+      <path d="M20 260 C 160 120, 260 340, 380 200 C 480 90, 560 300, 680 170 C 780 70, 860 230, 980 130"
+            stroke="var(--brass)" stroke-width="1.4" fill="none" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+      <!-- points: cx,cy computed roughly along path -->
+      <g class="atelier-point" data-city="Kyoto" data-note="Joinery bench — a Wren chair frame is being pegged, no nails, no glue." style="--px:130px; --py:190px;">
+        <circle cx="130" cy="190" r="6"/>
+        <circle cx="130" cy="190" r="14" class="pulse"/>
+      </g>
+      <g class="atelier-point" data-city="Milan" data-note="Leather cutting table — Arco table travertine tops are being scribed for veining match." style="--px:330px; --py:230px;">
+        <circle cx="330" cy="230" r="6"/>
+        <circle cx="330" cy="230" r="14" class="pulse"/>
+      </g>
+      <g class="atelier-point" data-city="Copenhagen" data-note="Steam room — oak staves for the Solano sideboard are bending around the jig." style="--px:530px; --py:150px;">
+        <circle cx="530" cy="150" r="6"/>
+        <circle cx="530" cy="150" r="14" class="pulse"/>
+      </g>
+      <g class="atelier-point" data-city="Oaxaca" data-note="Loom room — palm fibre for the Palma bench is dyed with cochineal and marigold." style="--px:730px; --py:200px;">
+        <circle cx="730" cy="200" r="6"/>
+        <circle cx="730" cy="200" r="14" class="pulse"/>
+      </g>
+      <g class="atelier-point" data-city="Cape Town" data-note="Stone yard — soapstone bases for the Umbra lamp are being hand-polished." style="--px:900px; --py:150px;">
+        <circle cx="900" cy="150" r="6"/>
+        <circle cx="900" cy="150" r="14" class="pulse"/>
+      </g>
+    </svg>
+
+    <div class="meridian-card" id="meridianCard">
+      <p class="meridian-card__city">Kyoto</p>
+      <p class="meridian-card__note">Joinery bench — a Wren chair frame is being pegged, no nails, no glue.</p>
+      <p class="meridian-card__hint">Tap another point on the line</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CRAFT / EDITORIAL ============ -->
+<section class="craft" id="craft">
+  <div class="craft__row">
+    <div class="craft__text">
+      <p class="eyebrow">01 — Material</p>
+      <h3>We buy the tree, not the plank.</h3>
+      <p>Our Copenhagen atelier sources whole oak trunks from managed forests within 200km,
+        which means the grain in your sideboard was cut, not selected from a catalogue. It's
+        slower. It's also the only way to guarantee the wood was still standing eighteen months
+        before it reached your floor.</p>
+    </div>
+    <div class="craft__art">
+      <svg viewBox="0 0 300 200"><g stroke="var(--walnut)" stroke-width="1.6" fill="none">
+        <circle cx="150" cy="100" r="70"/><circle cx="150" cy="100" r="52"/><circle cx="150" cy="100" r="34"/><circle cx="150" cy="100" r="16"/>
+        <path d="M150 30 L150 170" opacity="0.3"/>
+      </g></svg>
+    </div>
+  </div>
+  <div class="craft__row craft__row--reverse">
+    <div class="craft__text">
+      <p class="eyebrow">02 — Finish</p>
+      <h3>Twenty-six hours of hand, machine-free.</h3>
+      <p>Every visible surface passes through a person before it passes through you — sanded,
+        oiled, and checked under raking light by someone who will sign the underside of the
+        piece. If a maker isn't satisfied, the piece doesn't ship. That's cost us shipping
+        dates. We've kept the rule anyway.</p>
+    </div>
+    <div class="craft__art">
+      <svg viewBox="0 0 300 200"><g stroke="var(--walnut)" stroke-width="1.6" fill="none" stroke-linecap="round">
+        <path d="M60 150 Q150 40 240 150"/>
+        <path d="M90 150 Q150 80 210 150" opacity="0.5"/>
+        <path d="M110 150 Q150 110 190 150" opacity="0.3"/>
+      </g></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRESS MARQUEE ============ -->
+<section class="press">
+  <div class="press__track">
+    <span>&ldquo;The rare furniture house that ships the same chair to Osaka and Oaxaca &mdash; and both cities keep it.&rdquo; — Wallpaper*</span>
+    <span>&ldquo;A meridian, literally: you can trace where your table was born.&rdquo; — Monocle</span>
+    <span>&ldquo;Proof that global doesn't have to mean flat-packed.&rdquo; — AD India</span>
+    <span>&ldquo;The rare furniture house that ships the same chair to Osaka and Oaxaca &mdash; and both cities keep it.&rdquo; — Wallpaper*</span>
+    <span>&ldquo;A meridian, literally: you can trace where your table was born.&rdquo; — Monocle</span>
+    <span>&ldquo;Proof that global doesn't have to mean flat-packed.&rdquo; — AD India</span>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER / CTA ============ -->
+<section class="cta" id="contact">
+  <div class="cta__inner">
+    <p class="eyebrow">Private Client &amp; Trade</p>
+    <h2>Bring the meridian to your address.</h2>
+    <p class="cta__sub">Book a design consultation — virtual or at our New Delhi showroom —
+      and we'll walk you through fabrics, wood tone, and lead times atelier by atelier.</p>
+    <form class="cta__form" id="ctaForm">
+      <input type="email" placeholder="you@email.com" required aria-label="Email address">
+      <button type="submit">Request Consultation</button>
+    </form>
+    <p class="cta__note" id="ctaNote">We reply within two business days, from a person, not a bot.</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="journal">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <p class="footer__mark">Meridian House</p>
+      <p>Furniture designed and hand-finished across five ateliers, shipped worldwide from our New Delhi bonded warehouse.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__head">Shop</p>
+      <a href="#collections">Seating</a>
+      <a href="#collections">Tables</a>
+      <a href="#collections">Lighting</a>
+      <a href="#collections">Textiles</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__head">House</p>
+      <a href="#ateliers">The Ateliers</a>
+      <a href="#craft">Craft &amp; Materials</a>
+      <a href="#journal">Journal</a>
+      <a href="#contact">Trade Program</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__head">Showroom</p>
+      <p>C-42 Defence Colony<br>New Delhi 110024</p>
+      <p>+91 11 4567 8900</p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2026 Meridian House. All rights reserved.</p>
+    <div class="footer__legal">
+      <a href="#">Privacy</a><a href="#">Shipping &amp; Returns</a><a href="#">Trade Terms</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
